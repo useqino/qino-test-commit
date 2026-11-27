@@ -5,8 +5,8 @@ export default initQino({
   mediaFolder: "public",
   cloud: {
     publish: {
-      mode: "open_pull_request",
-      reviewBeforePublish: { bypassIfAdmin: true },
+      mode: "commit_to_default_branch",
+      reviewBeforePublish: false,
     },
   },
 });
