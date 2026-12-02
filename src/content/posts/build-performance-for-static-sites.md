@@ -1,5 +1,5 @@
 ---
-title: "Build Performance for Static Sites"
+title: "Offline 17959766147"
 created-on: "2026-01-19T11:00:00Z"
 updated-on: "2026-01-26T15:30:00Z"
 image: "/images/andalusian-countryside.webp"
